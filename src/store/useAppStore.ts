@@ -34,7 +34,7 @@ export type AppState = {
 
 export const useAppStore = create<AppState>((set) => ({
   hydrated: false,
-  onboardingComplete: false,
+  onboardingComplete: true,
   remindersEnabled: false,
   theme: "dark",
   sessions: [],
